@@ -1,0 +1,4 @@
+resource_group_name  = "rg-example-state"
+storage_account_name = "replacewithstorageaccount"
+container_name       = "example-state"
+key                  = "example/monitoring.tfstate"

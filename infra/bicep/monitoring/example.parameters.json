@@ -1,0 +1,45 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "location": {
+      "value": "ukwest"
+    },
+    "appServiceName": {
+      "value": "example-web"
+    },
+    "appServicePlanName": {
+      "value": "asp-example"
+    },
+    "logAnalyticsWorkspaceId": {
+      "value": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-example/providers/Microsoft.OperationalInsights/workspaces/law-example"
+    },
+    "applicationInsightsMode": {
+      "value": "none"
+    },
+    "applicationInsightsName": {
+      "value": "appi-example-web"
+    },
+    "createActionGroup": {
+      "value": false
+    },
+    "existingActionGroupId": {
+      "value": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-example/providers/Microsoft.Insights/actionGroups/ag-example"
+    },
+    "enableWorkbook": {
+      "value": true
+    },
+    "enableAvailabilityTest": {
+      "value": false
+    },
+    "availabilityTestName": {
+      "value": "avail-example-web"
+    },
+    "availabilityTestUrl": {
+      "value": "https://example.com"
+    },
+    "excessiveRequestsThreshold": {
+      "value": 100
+    }
+  }
+}
